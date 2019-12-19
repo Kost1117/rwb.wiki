@@ -1,1 +1,1 @@
-Welcome to the rwb wiki!
+# Here will be White Belt Course lections
